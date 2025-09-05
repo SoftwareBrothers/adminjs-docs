@@ -14,7 +14,7 @@ Before you will make installation and configuration steps make sure you met all 
 {% code overflow="wrap" %}
 
 ```bash
-$ yarn global add @adminjs/cloud-cli
+yarn global add @adminjs/cloud-cli
 ```
 
 {% endcode %}
@@ -92,7 +92,7 @@ config        string        optional        Path to your configuration file (rel
 #### Usage
 
 ```bash
-$ adminjs-cloud create --name=<string> --database=<string> --apiKey=<string> --apiSecret=<string>
+adminjs-cloud create --name=<string> --database=<string> --apiKey=<string> --apiSecret=<string>
 ```
 ### #deploy
 
@@ -109,5 +109,5 @@ config        string        optional        Path to your configuration file (rel
 #### Usage
 
 ```bash
-$ adminjs-cloud deploy --apiKey=<string> --apiSecret=<string> --config=[string]
+adminjs-cloud deploy --apiKey=<string> --apiSecret=<string> --config=[string]
 ```

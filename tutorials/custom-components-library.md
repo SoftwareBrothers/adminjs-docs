@@ -7,7 +7,7 @@ description: '@adminjs/custom-components'
 If standard library components are not enough there is available library with custom ones. It is  growing continuously to fulfill various users needs.
 
 ```shell
-$ yarn add @adminjs/custom-components
+yarn add @adminjs/custom-components
 ```
 
 Usage is similar to using [own components](broken-reference) instead writing own component just import one from library.

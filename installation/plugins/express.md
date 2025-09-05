@@ -10,14 +10,14 @@ coverY: 0
 Make sure you have installed AdminJS packages described in [Getting started](../getting-started.md) article.
 
 ```bash
-$ yarn add adminjs @adminjs/express
+yarn add adminjs @adminjs/express
 ```
 {% endhint %}
 
 To setup AdminJS panel with Express.js you need to have `express` installed and required peer dependencies:
 
 ```bash
-$ yarn add express tslib express-formidable express-session
+yarn add express tslib express-formidable express-session
 ```
 
 Afterwards, follow one of the examples below.
@@ -56,7 +56,7 @@ start()
 Install Express types:
 
 ```bash
-$ yarn add -D @types/express
+yarn add -D @types/express
 ```
 
 {% code title="app.ts" %}
@@ -100,7 +100,7 @@ To add authentication, you must use `AdminJSExpress.buildAuthenticatedRouter` in
 Install additional dependencies:
 
 ```bash
-$ yarn add connect-pg-simple
+yarn add connect-pg-simple
 ```
 
 {% code title="app.js" %}
@@ -182,8 +182,8 @@ If you plan to copy-paste this example, make sure you set the database connectio
 Install additional dependencies:
 
 ```bash
-$ yarn add connect-pg-simple
-$ yarn add -D @types/connect-pg-simple @types/express-session @types/express
+yarn add connect-pg-simple
+yarn add -D @types/connect-pg-simple @types/express-session @types/express
 ```
 
 {% code title="app.ts" %}

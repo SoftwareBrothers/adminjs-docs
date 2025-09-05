@@ -9,7 +9,7 @@ The password feature can be utilized to hash a user's password when editing it's
 Installation
 
 ```shell
-$ yarn add @adminjs/passwords
+yarn add @adminjs/passwords
 ```
 
 Next step is to add feature option to user resource

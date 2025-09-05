@@ -18,7 +18,7 @@ Before you start connecting your Objection models to AdminJS, we strongly advise
 You might need to install an additional library `ajv-formats`:
 
 ```bash
-$ yarn add ajv-formats
+yarn add ajv-formats
 ```
 
 {% code title="base-model.ts" %}

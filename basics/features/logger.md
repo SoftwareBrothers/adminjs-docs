@@ -11,7 +11,7 @@ The logger's purpose is to keep track of selected resources (i.e. tables) Every 
 Installation is pretty simple. First we have to install `@adminjs/logger` package
 
 ```shell
-$ yarn add @adminjs/logger
+yarn add @adminjs/logger
 ```
 
 We can use any database and any ORM package as described in **Adapters** section.

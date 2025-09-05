@@ -10,14 +10,14 @@ coverY: 0
 Make sure you have installed AdminJS packages described in [Getting started](../getting-started.md) article.
 
 ```bash
-$ yarn add adminjs @adminjs/fastify
+yarn add adminjs @adminjs/fastify
 ```
 {% endhint %}
 
 To setup AdminJS panel with Fastify you need to have `fastify` installed and required peer dependencies:
 
 ```bash
-$ yarn add fastify tslib
+yarn add fastify tslib
 ```
 
 Afterwards, follow one of the examples below.
@@ -105,7 +105,7 @@ To add authentication, you must use `AdminJSFastify.buildAuthenticatedRouter` in
 Install additional dependencies:
 
 ```bash
-$ yarn add @fastify/session connect-pg-simple
+yarn add @fastify/session connect-pg-simple
 ```
 
 {% code title="app.js" %}
@@ -193,8 +193,8 @@ If you plan to copy-paste this example, make sure you set the database connectio
 Install additional dependencies:
 
 ```bash
-$ yarn add @fastify/session connect-pg-simple
-$ yarn add -D @types/connect-pg-simple
+yarn add @fastify/session connect-pg-simple
+yarn add -D @types/connect-pg-simple
 ```
 
 {% code title="app.ts" %}

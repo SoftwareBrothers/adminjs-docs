@@ -98,7 +98,7 @@ As a workaround, you can follow the steps below to resolve the problem.
 
 Install `@types/styled-components` as a `devDependency` in your project:
 
-`$ yarn add -D @types/styled-components`
+`yarn add -D @types/styled-components`
 
 Create a custom `d.ts` file which extends `@adminjs/design-system/styled-components` - for example `./vendor-types/adminjs-styled-components.d.ts`:
 
