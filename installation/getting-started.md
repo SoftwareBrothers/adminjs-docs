@@ -37,19 +37,19 @@ AdonisJS (and Lucid) integration should be installed using Adonis CLI. Please re
 **NPM:**
 
 ```bash
-$ npm i -g @adminjs/cli
+npm i -g @adminjs/cli
 ```
 
 **Yarn:**
 
 ```bash
-$ yarn global add @adminjs/cli
+yarn global add @adminjs/cli
 ```
 
 #### Usage
 
 ```bash
-$ adminjs create
+adminjs create
 ```
 
 You may also set up your AdminJS application manually by following the rest of this documentation.
@@ -59,29 +59,29 @@ You may also set up your AdminJS application manually by following the rest of t
 First of all, install the core package:
 
 ```bash
-$ yarn add adminjs
+yarn add adminjs
 ```
 
 Next, install one of our plugins:
 
 ```bash
-$ yarn add @adminjs/express                # for Express server
-$ yarn add @adminjs/nestjs                 # for Nest server
-$ yarn add @adminjs/hapi                   # for Hapi server
-$ yarn add @adminjs/koa                    # for Koa server
-$ yarn add @adminjs/fastify                # for Fastify server
+yarn add @adminjs/express                # for Express server
+yarn add @adminjs/nestjs                 # for Nest server
+yarn add @adminjs/hapi                   # for Hapi server
+yarn add @adminjs/koa                    # for Koa server
+yarn add @adminjs/fastify                # for Fastify server
 ```
 
 Finally, install an adapter:
 
 ```bash
-$ yarn add @adminjs/typeorm                # for TypeORM
-$ yarn add @adminjs/sequelize              # for Sequelize
-$ yarn add @adminjs/mongoose               # for Mongoose
-$ yarn add @adminjs/prisma                 # for Prisma
-$ yarn add @adminjs/mikroorm               # for MikroORM
-$ yarn add @adminjs/objection              # for Objection
-$ yarn add @adminjs/sql                    # for raw SQL, currently supports only Postgres
+yarn add @adminjs/typeorm                # for TypeORM
+yarn add @adminjs/sequelize              # for Sequelize
+yarn add @adminjs/mongoose               # for Mongoose
+yarn add @adminjs/prisma                 # for Prisma
+yarn add @adminjs/mikroorm               # for MikroORM
+yarn add @adminjs/objection              # for Objection
+yarn add @adminjs/sql                    # for raw SQL, currently supports only Postgres
 ```
 
 ### Setup

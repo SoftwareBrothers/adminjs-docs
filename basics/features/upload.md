@@ -14,7 +14,7 @@ There is possibility to use different storage for files:&#x20;
 
 To install the upload feature run:
 
-<pre class="language-shell"><code class="lang-shell"><strong>$ yarn add @adminjs/upload
+<pre class="language-shell"><code class="lang-shell"><strong>yarn add @adminjs/upload
 </strong></code></pre>
 
 The main concept of the upload feature is that it sends uploaded files to an external source. The database keeps the information about path and folder name where the file was stored.

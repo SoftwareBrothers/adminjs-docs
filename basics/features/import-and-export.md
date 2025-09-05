@@ -9,7 +9,7 @@ AdminJS offers a feature called "@adminjs/import-export" which solves this use c
 To install add the package to your project.
 
 ```shell
-$ yarn add @adminjs/import-export
+yarn add @adminjs/import-export
 ```
 
 Then add one line (`features`) to resource entry in AdminJS config.

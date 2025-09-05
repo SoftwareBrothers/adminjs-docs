@@ -10,14 +10,14 @@ coverY: 0
 Make sure you have installed AdminJS packages described in [Getting started](../getting-started.md) article.
 
 ```bash
-$ yarn add adminjs @adminjs/hapi
+yarn add adminjs @adminjs/hapi
 ```
 {% endhint %}
 
 To setup AdminJS panel with Hapi you need to have `@hapi/hapi` installed and required peer dependencies:
 
 ```bash
-$ yarn add @hapi/hapi @hapi/boom @hapi/cookie @hapi/inert
+yarn add @hapi/hapi @hapi/boom @hapi/cookie @hapi/inert
 ```
 
 Afterwards, follow one of the examples below.

@@ -23,7 +23,7 @@ All premium features currently use **One Time Payment** model and you can use th
 Installing the library:
 
 ```bash
-$ yarn add @adminjs/firebase-auth
+yarn add @adminjs/firebase-auth
 ```
 
 The license key should be provided via `FirebaseAuthProvider` constructor:

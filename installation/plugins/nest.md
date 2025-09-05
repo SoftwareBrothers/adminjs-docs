@@ -19,7 +19,7 @@ Example repository with AdminJS v7 working with NestJS & ESM:\
 Make sure you have installed AdminJS packages described in [Getting started](../getting-started.md) article.
 
 ```bash
-$ yarn add adminjs @adminjs/nestjs
+yarn add adminjs @adminjs/nestjs
 ```
 {% endhint %}
 
@@ -29,15 +29,15 @@ As of version `5.x.x` of `@adminjs/nestjs`, the plugin only supports Nest server
 If you are starting a new project, install `nest-cli` and bootstrap the project:
 
 ```bash
-$ npm i -g @nestjs/cli
-$ nest new
+npm i -g @nestjs/cli
+nest new
 ```
 {% endhint %}
 
 `@adminjs/nestjs` uses `@adminjs/express` to set up AdminJS, because of this you have to additionally install it's dependencies:
 
 ```bash
-$ yarn add @adminjs/express express-session express-formidable
+yarn add @adminjs/express express-session express-formidable
 ```
 
 Set `moduleResolution` to `nodenext` or `node16` in your `tsconfig.json`:
@@ -106,7 +106,7 @@ export class AppModule {}
 Now you should be able to start your AdminJS application:
 
 ```bash
-$ nest start
+nest start
 ```
 
 AdminJS panel will be available under `http://localhost:3000/admin` if you have followed this example thoroughly.

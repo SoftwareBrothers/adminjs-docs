@@ -10,14 +10,14 @@ coverY: 0
 Make sure you have installed AdminJS packages described in [Getting started](../getting-started.md) article.
 
 ```bash
-$ yarn add adminjs @adminjs/koa
+yarn add adminjs @adminjs/koa
 ```
 {% endhint %}
 
 To setup AdminJS panel with Koa you need to have `koa` installed and required peer dependencies:
 
 ```bash
-$ yarn add koa @koa/router koa2-formidable
+yarn add koa @koa/router koa2-formidable
 ```
 
 Afterwards, follow one of the examples below.
@@ -61,7 +61,7 @@ start()
 Install additional dependencies:
 
 ```bash
-$ yarn add -D @types/koa
+yarn add -D @types/koa
 ```
 
 {% code title="app.ts" %}
@@ -165,7 +165,7 @@ As you may have noticed, the `authenticate` function compares credentials you su
 Install additional dependencies:
 
 ```bash
-$ yarn add -D @types/koa
+yarn add -D @types/koa
 ```
 
 {% code title="app.ts" %}

@@ -9,7 +9,7 @@ The Leaflet feature (`@adminjs/leaflet`) integrates Leaflet ([https://leafletjs.
 ## Installation
 
 ```bash
-$ yarn add @adminjs/leaflet # or: npm install @adminjs/leaflet
+yarn add @adminjs/leaflet # or: npm install @adminjs/leaflet
 ```
 
 ## Usage
@@ -232,14 +232,14 @@ An example application can be found in [@adminjs/leaflet GitHub repository](http
 ### Installation
 
 ```bash
-$ git clone https://github.com/SoftwareBrothers/adminjs-leaflet.git
-$ cd adminjs-leaflet
-$ yarn install
-$ yarn build
-$ cd example-app
-$ yarn install
-$ docker-compose up -d
-$ yarn start
+git clone https://github.com/SoftwareBrothers/adminjs-leaflet.git
+cd adminjs-leaflet
+yarn install
+yarn build
+cd example-app
+yarn install
+docker-compose up -d
+yarn start
 ```
 
 ## Issues & Ideas

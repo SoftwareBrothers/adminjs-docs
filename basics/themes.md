@@ -22,7 +22,7 @@ Themes are a new feature of AdminJS version 7 which introduces new UI customizat
 ### Installation
 
 ```bash
-$ yarn add @adminjs/themes
+yarn add @adminjs/themes
 ```
 
 ### Usage
@@ -178,8 +178,8 @@ const authenticate = (email, password) => {
 ### Commands
 
 ```bash
-$ npx adminjs-themes generate <options>
-$ npx adminjs-themes bundle <options>
+npx adminjs-themes generate <options>
+npx adminjs-themes bundle <options>
 ```
 
 #### #generate

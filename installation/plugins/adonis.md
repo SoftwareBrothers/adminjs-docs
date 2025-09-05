@@ -17,21 +17,21 @@ Below you will find a simplified list of steps required to set up your AdminJS p
 First of all, create your AdonisJS app if you haven't got one yet:
 
 ```bash
-$ npm init adonisjs@latest -- -K=slim
+npm init adonisjs@latest -- -K=slim
 ```
 
 Follow the steps from AdonisJS CLI to configure your application and once it's installed, navigate to the newly created directory.
 
 ```bash
-$ cd <your_app_directory>
+cd <your_app_directory>
 ```
 
 AdminJS requires you to install and configure `@adonisjs/session` and `@adonisjs/lucid`
 
 ```bash
-$ npm install @adonisjs/session @adonisjs/lucid
-$ node ace configure @adonisjs/session
-$ node ace configure @adonisjs/lucid
+npm install @adonisjs/session @adonisjs/lucid
+node ace configure @adonisjs/session
+node ace configure @adonisjs/lucid
 ```
 
 This will create a configuration file for `@adonisjs/session` in  `config/session.ts`. The default configuration will allow you to sign into your admin panel in your development environment, but before you deploy to production, please see the [official documentation](https://docs.adonisjs.com/guides/session#session).
@@ -41,14 +41,14 @@ You should also configure Lucid in `config/database.ts`. Without this, you won't
 You will also need to install the core package of AdminJS:
 
 ```bash
-$ npm install adminjs
+npm install adminjs
 ```
 
 Finally, install `@adminjs/adonis` which will add AdminJS integration into your application.
 
 ```bash
-$ npm install @adminjs/adonis
-$ node ace configure @adminjs/adonis
+npm install @adminjs/adonis
+node ace configure @adminjs/adonis
 ```
 
 Three new files should appear in your codebase.

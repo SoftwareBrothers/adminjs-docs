@@ -40,7 +40,7 @@ All premium features currently use **One Time Payment** model and you can use th
 Installing the library:
 
 ```bash
-$ yarn add @adminjs/relations
+yarn add @adminjs/relations
 ```
 
 The license key should be provided to `owningRelationSettingsFeature`:
